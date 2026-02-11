@@ -1,0 +1,2 @@
+# offline_hgindi_voice_assistant_data
+complete codes
